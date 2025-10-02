@@ -168,13 +168,13 @@ const EditRecord = ({ userId, record, onBack }) => {
 
         <FormSection title="Clinical Notes">
           <div className="md:col-span-2">
-            <TextAreaField label="Pre-operative Notes" id="preOpNotes" rows={4} value={formData.preOpNotes} onChange={handleChange} />
+            <TextAreaField label="Pre Operative Notes" id="preOpNotes" rows={4} value={formData.preOpNotes} onChange={handleChange} />
           </div>
           <div className="md:col-span-2">
             <TextAreaField label="Per operative findings/Procedure" id="perOpFindings" rows={4} value={formData.perOpFindings} onChange={handleChange} />
           </div>
           <div className="md:col-span-2">
-            <TextAreaField label="Post-operative Notes" id="postOpNotes" rows={4} value={formData.postOpNotes} onChange={handleChange} />
+            <TextAreaField label="Post Operative Notes" id="postOpNotes" rows={4} value={formData.postOpNotes} onChange={handleChange} />
           </div>
           <div className="md:col-span-2">
             <TextAreaField label="Follow-up Notes" id="followUpNotes" rows={4} value={formData.followUpNotes} onChange={handleChange} />
@@ -184,14 +184,14 @@ const EditRecord = ({ userId, record, onBack }) => {
         <div className="bg-white p-6 md:p-8 rounded-xl shadow-lg mb-8 border border-gray-100">
           <h3 className="text-xl font-semibold text-gray-800 border-b pb-3 mb-6">Medical Images</h3>
           <div className="w-full mb-4">
-            <label htmlFor="preOpsImages" className="text-sm font-medium text-gray-900 block mb-2">Pre-Ops Images (JPG format)</label>
+            <label htmlFor="preOpsImages" className="text-sm font-medium text-gray-900 block mb-2">Pre Operative Images (JPG format)</label>
             <input type="file" id="preOpsImages" name="preOpsImages" accept=".jpg,.jpeg" multiple
               className="block w-full text-sm text-gray-900 border border-gray-300 rounded-lg cursor-pointer bg-gray-50 focus:outline-none file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-sm file:font-semibold file:bg-blue-50 file:text-blue-700"
               onChange={handleChange} />
             {formData.preOpsImages?.length > 0 && <p className="mt-2 text-sm text-gray-600">{formData.preOpsImages.length} file(s) selected.</p>}
           </div>
           <div className="w-full mb-4">
-            <label htmlFor="postOpsImages" className="text-sm font-medium text-gray-900 block mb-2">Post-Ops Images (JPG format)</label>
+            <label htmlFor="postOpsImages" className="text-sm font-medium text-gray-900 block mb-2">Post Operative Images (JPG format)</label>
             <input type="file" id="postOpsImages" name="postOpsImages" accept=".jpg,.jpeg" multiple
               className="block w-full text-sm text-gray-900 border border-gray-300 rounded-lg cursor-pointer bg-gray-50 focus:outline-none file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-sm file:font-semibold file:bg-blue-50 file:text-blue-700"
               onChange={handleChange} />

@@ -70,15 +70,15 @@ const RecordDetails = ({ records, selectedRecordId, onBackToRecords }) => {
                 <h3 className="text-xl font-semibold text-gray-800 border-b pb-3 mb-6">Clinical Notes</h3>
                 <div className="space-y-6">
                     <DetailItem label="Diagnosis" value={record.diagnosis} />
-                    <DetailItem label="Pre-operative Notes" value={record.preOpNotes} isNote />
+                    <DetailItem label="Pre Operative Notes" value={record.preOpNotes} isNote />
                     <DetailItem label="Per operative findings/Procedure" value={record.perOpFindings} isNote />
-                    <DetailItem label="Post-operative Notes" value={record.postOpNotes} isNote />
+                    <DetailItem label="Post Operative Notes" value={record.postOpNotes} isNote />
                     <DetailItem label="Follow-up Notes" value={record.followUpNotes} isNote />
                 </div>
             </div>
 
-            <ImageSection title="Pre-Ops Images" images={record.preOpsImages} />
-            <ImageSection title="Post-Ops Images" images={record.postOpsImages} />
+            <ImageSection title="Pre Operative Images" images={record.preOpsImages} />
+            <ImageSection title="Post Operative Images" images={record.postOpsImages} />
             {record.followUpImages?.map((followUp, index) => (
               <ImageSection key={index} title={`Follow-up #${followUp.followUpNumber}`} images={followUp.urls} />
             ))}
